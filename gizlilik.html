@@ -22,7 +22,7 @@ p.b{padding-left:8px}
 <header><span class="brand">Seans</span><span class="brand badge">YKS</span></header>
 <nav><a href="gizlilik.html">Gizlilik Politikası ve KVKK Aydınlatma Metni</a><a href="kosullar.html">Kullanım Koşulları</a><a href="hesap-silme.html">Hesap ve Veri Silme</a></nav><article>
 <h1>Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
-<p class="muted">Son güncelleme: 28 Ekim 2026</p>
+<p class="muted">Son güncelleme: 19 Kasım 2026</p>
 <p>Bu metin, Seans YKS uygulamasını kullanırken hangi verilerinin işlendiğini, neden işlendiğini ve haklarını 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında açıklar.</p>
 <h2>1. Veri sorumlusu</h2>
 <p>Veri sorumlusu: Mikail Enes Doğan (Seans YKS geliştiricisi)</p>
@@ -31,21 +31,30 @@ p.b{padding-left:8px}
 <p>Hesap bilgileri (sunucuda saklanır):</p>
 <p class="b">• Adın ve e-posta adresin</p>
 <p class="b">• Şifren: Google Firebase Authentication tarafından geri çözülemeyecek şekilde (hash) saklanır, biz dahil kimse göremez.</p>
+<p class="b">• Google veya Apple ile giriş yaparsan: o hesabın adın, e-posta adresin (Apple'da gizlediysen Apple'ın yönlendirme adresi) ve giriş kimliği. Google/Apple şifreni biz görmeyiz.</p>
 <p class="b">• Hesabın teknik kimliği, oluşturulma ve son giriş zamanı</p>
 <p>Çalışma verileri (yalnızca senin telefonunda saklanır, bize gönderilmez):</p>
 <p class="b">• Alan seçimin, programların, görevlerin, hedeflerin, deneme netlerin ve notların</p>
 <p class="b">• Kütüphanene eklediğin kitaplar ve soru fotoğrafların</p>
 <p class="b">• Ders sayacı süreleri, tema ve bildirim tercihlerin</p>
+<p>Canlı çalışma radarı (sunucuda, geçici):</p>
+<p class="b">• Ders sayacını başlattığında hesabının teknik kimliği ve sayacın en geç ne zamana kadar sayılacağı (en fazla 2 saat sonrası) yazılır. Sayaç durunca, çıkış yaptığında veya hesabını sildiğinde bu kayıt silinir. Diğer kullanıcılar yalnızca toplam sayıyı görür; adın veya e-postan gösterilmez.</p>
+<p>Abonelik (PRO) bilgisi:</p>
+<p class="b">• Ödeme Google Play veya App Store tarafından alınır; kart bilgilerin bize hiç ulaşmaz. Uygulama yalnızca aboneliğinin aktif olup olmadığını mağazadan öğrenir ve telefonunda saklar.</p>
 <h2>3. Verileri hangi amaçla işliyoruz?</h2>
 <p class="b">• Hesap oluşturmak, giriş yapmanı sağlamak ve hesabını korumak</p>
 <p class="b">• E-posta adresini doğrulamak ve şifre sıfırlama bağlantısı göndermek</p>
 <p class="b">• Destek taleplerine cevap vermek</p>
 <p class="b">• Uygulamanın özelliklerini (program, hatırlatma, kütüphane) çalıştırmak</p>
-<p>Verilerini reklam, profilleme veya satış amacıyla kullanmıyoruz.</p>
+<p class="b">• Canlı çalışma radarında o an çalışan kişi sayısını göstermek</p>
+<p class="b">• PRO aboneliğini doğrulamak ve PRO özelliklerini açmak</p>
+<p class="b">• Uygulamayı ücretsiz sunabilmek için reklam göstermek (bkz. 7. madde)</p>
+<p>Hesap ve çalışma verilerini reklam, profilleme veya satış amacıyla kullanmıyoruz.</p>
 <h2>4. Hukuki sebep</h2>
 <p>Hesap bilgilerin KVKK m.5/2-c (bir sözleşmenin kurulması ve ifası için gerekli olması) ve m.5/2-f (hizmetin güvenliği için meşru menfaat) hukuki sebeplerine dayanarak, otomatik yollarla işlenir.</p>
 <h2>5. Verilerin aktarılması</h2>
-<p>Hesap bilgilerin, kimlik doğrulama hizmeti aldığımız Google (Firebase Authentication) sunucularında saklanır. Bu sunucular yurt dışında bulunabilir; aktarım KVKK m.9 kapsamında, Google'ın sunduğu standart sözleşme hükümleri ve güvenlik önlemleri çerçevesinde yapılır.</p>
+<p>Hesap bilgilerin ve radar kaydın, hizmet aldığımız Google (Firebase Authentication ve Cloud Firestore) sunucularında saklanır. Bu sunucular yurt dışında bulunabilir; aktarım KVKK m.9 kapsamında, Google'ın sunduğu standart sözleşme hükümleri ve güvenlik önlemleri çerçevesinde yapılır.</p>
+<p>Reklam gösterimi için Google AdMob, telefonundan doğrudan bazı cihaz verileri alır (bkz. 7. madde); bu verilere biz erişmeyiz.</p>
 <p>Verilerin bunun dışında hiçbir üçüncü kişiye satılmaz, kiralanmaz veya paylaşılmaz. Yasal bir zorunluluk olursa yalnızca yetkili kamu kurumlarıyla, gerektiği kadar paylaşılır.</p>
 <h2>6. İzinler ve neden istendikleri</h2>
 <p class="b">• Bildirimler: Ders saatinden 5 dakika önce ve uygulamaya uzun süre girmediğinde hatırlatma göstermek için. Bildirimler telefonunda planlanır, hiçbir veri dışarı gönderilmez. İstediğin zaman telefon ayarlarından kapatabilirsin.</p>
@@ -54,7 +63,10 @@ p.b{padding-left:8px}
 <p class="b">• Kamera ve galeri: Yalnızca sen soru fotoğrafı eklemek istediğinde, seçtiğin fotoğrafı almak için. Fotoğraflar telefonunda kalır.</p>
 <p class="b">• İnternet: Giriş yapmak ve linkini yapıştırdığın kitabın bilgilerini getirmek için. Kitap linkindeki siteye istek doğrudan telefonundan gider; o site kendi gizlilik kurallarına tabidir.</p>
 <h2>7. Reklam ve analiz</h2>
-<p>Bu sürümde reklam, reklam kimliği veya kullanım analizi (analytics) aracı bulunmaz. İleride eklenirse bu metin güncellenir ve uygulama içinde bildirilir.</p>
+<p>Uygulama ücretsizdir ve Google AdMob reklamları gösterir. Açılışta reklam gösterilmez; yalnızca alt menüdeki bazı bölümlere ilk geçişte, uygulamaya her girişinde en fazla iki tam ekran reklam çıkar.</p>
+<p>Reklamları gösterebilmek, reklam performansını ölçmek ve sahtekarlığı önlemek için Google AdMob telefonundan şu verileri alır ve işler: reklam kimliği (Android reklam kimliği / app set ID), IP adresi (yaklaşık konum tahmini için), reklamlarla etkileşimin (gösterim, dokunma) ve uygulama performans bilgileri. Bu veriler şifreli bağlantıyla (TLS) iletilir. Ayrıntı: https://policies.google.com/technologies/partner-sites</p>
+<p>Kişiselleştirilmiş reklamları istemiyorsan telefonunun Ayarlar &gt; Google &gt; Reklamlar bölümünden reklam kimliğini silebilir veya sıfırlayabilirsin. Avrupa Ekonomik Alanı'ndaysan uygulama açılışında Google'ın izin penceresi gösterilir.</p>
+<p>Hesap bilgilerin (ad, e-posta) ve çalışma verilerin reklam şirketleriyle paylaşılmaz. Uygulamada ayrıca kullanım analizi (analytics) aracı bulunmaz.</p>
 <h2>8. Saklama süresi ve silme</h2>
 <p>Hesap bilgilerin hesabın açık olduğu sürece saklanır. Profil &gt; &quot;Hesabı sil&quot; ile hesabını sildiğinde hesap bilgilerin sunucudan, çalışma verilerin telefonundan kalıcı olarak silinir. Uygulamayı kaldırmak telefondaki verileri siler ama hesabı silmez. Ayrıntılar &quot;Hesap Silme&quot; sayfasındadır.</p>
 <h2>9. Güvenlik</h2>
@@ -65,5 +77,5 @@ p.b{padding-left:8px}
 <p>Kişisel verilerinin işlenip işlenmediğini öğrenme, bilgi isteme, işlenme amacını öğrenme, aktarıldığı kişileri bilme, eksik veya yanlışsa düzeltilmesini, silinmesini veya yok edilmesini isteme, bu işlemlerin aktarılan kişilere bildirilmesini isteme, otomatik analiz sonucu aleyhine bir sonuca itiraz etme ve kanuna aykırı işleme nedeniyle zarara uğrarsan zararın giderilmesini talep etme hakların vardır.</p>
 <p>Başvurunu kayıtlı e-posta adresinden yksseans@gmail.com adresine gönderebilirsin. En geç 30 gün içinde ücretsiz cevap verilir.</p>
 <h2>12. Değişiklikler</h2>
-<p>Bu metin güncellenebilir. Önemli değişiklikler uygulama içinde duyurulur. Son güncelleme: 28 Ekim 2026</p>
+<p>Bu metin güncellenebilir. Önemli değişiklikler uygulama içinde duyurulur. Son güncelleme: 19 Kasım 2026</p>
 </article><p class="muted">İletişim: <a href="mailto:yksseans@gmail.com">yksseans@gmail.com</a></p></main></body></html>
